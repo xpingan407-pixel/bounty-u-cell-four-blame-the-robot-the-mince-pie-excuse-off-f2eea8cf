@@ -1,0 +1,1 @@
+The guilt flicker in the crumbs line is a brief, subconscious pang of remorse that surfaces when scattered crumbs reveal a moment of mindless consumption—an instantaneous pang of "I shouldn't have" before rationalization takes over.
